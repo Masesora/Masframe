@@ -1,0 +1,169 @@
+<!-- Pieza 08 · Taller × Margen · pantalla dividida 9:16 (1080x1920).
+     Arriba, el titular de cada momento. Abajo a la izquierda, el hueco del clip de Maite (assets/clip.mp4, zona 90,700,420,670
+     en reel.json); sin clip se ve el número grande de cada paso. Abajo a la derecha, el esquema: lo que cobras frente a lo que cuesta.
+     Zona segura de Instagram/TikTok: y 250 a 1500 y margen derecho de 120 px (botones de TikTok). Sin cifras de dinero: el plan no trae ejemplo para esta pieza. -->
+<style>
+.frame{height:1920px}
+.safe{top:250px;bottom:420px}
+.brand{bottom:300px}
+.d h1{font-size:84px;line-height:1.08;margin-top:10px}
+.d h2{font-size:64px;line-height:1.12;margin-top:10px}
+.d h2.s{font-size:58px}
+.d .sub{font-size:36px;line-height:1.3;color:rgba(255,255,255,.85);margin-top:18px;font-weight:500}
+.d .sub b{color:var(--gold2);font-weight:700}
+/* Hueco del clip (izquierda) */
+.cl{position:absolute;left:90px;top:700px;width:420px;height:760px;z-index:2;border-radius:30px;overflow:hidden;
+    background:linear-gradient(160deg,rgba(30,48,96,.95),rgba(15,26,53,.95));border:3px solid rgba(184,157,82,.55)}
+.cl .in{position:absolute;left:0;right:0;top:0;height:670px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px}
+.cl .n{font-weight:800;font-size:250px;line-height:.9;color:var(--gold2)}
+.cl .n.sm{font-size:150px}
+.cl .w{font-weight:700;font-size:34px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:24px;line-height:1.3}
+.cl .who{position:absolute;left:0;right:0;bottom:0;height:90px;background:var(--gold);color:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cl .who b{font-weight:800;font-size:30px;letter-spacing:.12em}
+.cl .who span{font-weight:600;font-size:18px;letter-spacing:.2em;text-transform:uppercase}
+/* Esquema: lo que cobras frente a lo que cuesta (derecha) */
+.cmp{position:absolute;left:550px;width:410px;top:700px;height:760px;z-index:2;display:flex;gap:22px}
+.col{flex:1;display:flex;flex-direction:column;height:100%}
+.col .bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.col .lab{height:86px;margin-top:14px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:27px;line-height:1.15;color:var(--gold2);text-transform:uppercase;letter-spacing:.04em}
+.bk{border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:26px;line-height:1.15;padding:0 8px}
+.bk.cob{height:100%;background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--navy);font-weight:800;font-size:30px}
+.bk.c{background:rgba(255,255,255,.10);border:3px solid rgba(184,157,82,.8);color:#fff}
+.bk.r{background:rgba(184,71,31,.85);border:3px solid var(--crit);color:#fff;box-shadow:0 0 26px rgba(184,71,31,.6)}
+.bk.q{background:transparent;border:3px dashed rgba(255,255,255,.35);color:rgba(255,255,255,.55)}
+.bk.m{background:rgba(46,125,79,.30);border:3px solid var(--ok);color:#fff}
+.bk.mt{background:rgba(46,125,79,.30);border:3px solid var(--ok);color:#fff;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.dim{opacity:.35}
+/* Lista (derecha) */
+.fl{position:absolute;left:550px;width:410px;top:700px;height:760px;z-index:2;display:flex;flex-direction:column;justify-content:flex-start;gap:26px}
+.nd{position:relative;height:138px;border-radius:24px;border:3px solid var(--crit);background:rgba(184,71,31,.28);display:flex;align-items:center;gap:18px;padding:0 22px}
+.nd .i{flex:0 0 auto;width:62px;height:62px;border-radius:50%;background:var(--crit);color:#fff;font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center}
+.nd .t{font-weight:700;font-size:34px;line-height:1.15}
+.stop{background:var(--crit);color:#fff;font-weight:800;font-size:24px;letter-spacing:.14em;text-align:center;
+      padding:18px 14px;border-radius:999px;font-size:22px;letter-spacing:.08em;box-shadow:0 0 0 6px rgba(184,71,31,.35),0 0 30px rgba(184,71,31,.7);text-transform:uppercase}
+/* Cuentas y cierre (derecha) */
+.fr{border:3px solid var(--gold);background:rgba(255,255,255,.05);border-radius:26px;padding:36px 24px;text-align:center}
+.fr .a{font-weight:800;font-size:34px;color:var(--gold2);line-height:1.18}
+.fr .l{height:5px;background:var(--gold);margin:22px 0;border-radius:3px}
+.fr .b{font-weight:700;font-size:30px;line-height:1.2}
+.x30{font-weight:800;font-size:66px;text-align:center;margin:10px 0}
+.lv{border-radius:24px;padding:24px 26px;font-size:28px;font-weight:600;line-height:1.3;background:var(--crit)}
+.lv b{display:block;font-size:33px;font-weight:800}
+.lv.ok{background:rgba(46,125,79,.85)}
+.esc{font-weight:700;font-size:28px;letter-spacing:.16em;color:var(--gold2);text-transform:uppercase;text-align:center;line-height:1.35}
+.go{text-align:center;background:var(--gold);color:var(--navy);font-weight:800;font-size:46px;border-radius:999px;padding:30px 10px}
+.pill2{text-align:center;border:3px solid var(--gold);color:var(--gold2);font-weight:700;font-size:30px;letter-spacing:.08em;padding:20px 10px;border-radius:999px}
+</style>
+
+<!-- ============ 01 · Gancho A ============ -->
+<div class="frame d" data-name="01_gancho">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h1>Las horas<br><span class="gold">que estás regalando.</span></h1>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">?</div><div class="w">horas<br>sin cobrar</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="cmp"><div class="col"><div class="bar"><div class="bk cob">Lo que<br>cobras</div></div><div class="lab">Cobras</div></div><div class="col"><div class="bar"><div class="bk mt" style="height:7%">Margen</div><div class="bk r" style="height:21%">Trabajo<br>sin cobrar</div><div class="bk c" style="height:20%">Tu sueldo</div><div class="bk c" style="height:22%">Personal</div><div class="bk c" style="height:20%">Material</div></div><div class="lab">Lo que<br>cuesta</div></div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 01 · Gancho B (TikTok, a los 14 días; gancho 2 del §9) ============ -->
+<div class="frame d" data-name="01_gancho_B">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>Nadie te enseñó a calcular<br><span class="gold">cuánto te queda de cada reparación.</span></h2>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">?</div><div class="w">horas<br>sin cobrar</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="cmp"><div class="col"><div class="bar"><div class="bk cob">Lo que<br>cobras</div></div><div class="lab">Cobras</div></div><div class="col"><div class="bar"><div class="bk mt" style="height:7%">Margen</div><div class="bk r" style="height:21%">Trabajo<br>sin cobrar</div><div class="bk c" style="height:20%">Tu sueldo</div><div class="bk c" style="height:22%">Personal</div><div class="bk c" style="height:20%">Material</div></div><div class="lab">Lo que<br>cuesta</div></div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 01 · Gancho C (TikTok, a los 21 días) ============ -->
+<div class="frame d" data-name="01_gancho_C">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h1>Una vuelta más, incluida.<br><span class="gold">¿Quién te la paga?</span></h1>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">?</div><div class="w">horas<br>sin cobrar</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="cmp"><div class="col"><div class="bar"><div class="bk cob">Lo que<br>cobras</div></div><div class="lab">Cobras</div></div><div class="col"><div class="bar"><div class="bk mt" style="height:7%">Margen</div><div class="bk r" style="height:21%">Trabajo<br>sin cobrar</div><div class="bk c" style="height:20%">Tu sueldo</div><div class="bk c" style="height:22%">Personal</div><div class="bk c" style="height:20%">Material</div></div><div class="lab">Lo que<br>cuesta</div></div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 02 · Lo que cuesta ============ -->
+<div class="frame d" data-name="02_cuesta">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>Lo que cobras<br><span class="gold">frente a lo que cuesta.</span></h2>
+    <div class="sub">Material, personal y <b>tu sueldo</b>.</div>
+  </div>
+  <div class="cl"><div class="in"><div class="n">3</div><div class="w">costes<br>que se ven</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="cmp"><div class="col"><div class="bar"><div class="bk cob">Lo que<br>cobras</div></div><div class="lab">Cobras</div></div><div class="col"><div class="bar"><div class="bk q" style="height:24%;font-size:64px;font-weight:800">?</div><div class="bk c" style="height:20%">Tu sueldo</div><div class="bk c" style="height:22%">Personal</div><div class="bk c" style="height:20%">Material</div></div><div class="lab">Lo que<br>cuesta</div></div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 03 · Trabajo sin cobrar ============ -->
+<div class="frame d" data-name="03_sin-cobrar">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>Revisiones, cambios,<br><span class="gold">una vuelta más.</span></h2>
+    <div class="sub">Trabajo que haces y <b>no cobras</b>.</div>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">4º</div><div class="w">el coste<br>que no se ve</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="fl"><div class="nd"><div class="i">!</div><div class="t">Revisiones</div></div><div class="nd"><div class="i">!</div><div class="t">Cambios</div></div><div class="nd"><div class="i">!</div><div class="t">Una vuelta más</div></div><div class="stop">Incluido · sin cobrar</div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 04 · Cuando lo sumas todo ============ -->
+<div class="frame d" data-name="04_sudar">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>El trabajo que más<br>hace sudar <span class="gold">a veces es el que menos deja.</span></h2>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">€?</div><div class="w">lo que<br>te queda</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="cmp"><div class="col"><div class="bar"><div class="bk cob">Lo que<br>cobras</div></div><div class="lab">Cobras</div></div><div class="col"><div class="bar"><div class="bk mt" style="height:7%">Margen</div><div class="bk r" style="height:21%">Trabajo<br>sin cobrar</div><div class="bk c" style="height:20%">Tu sueldo</div><div class="bk c" style="height:22%">Personal</div><div class="bk c" style="height:20%">Material</div></div><div class="lab">Lo que<br>cuesta</div></div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 05 · La hora real ============ -->
+<div class="frame d" data-name="05_hora">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>Primer paso:<br><span class="gold">tu hora real.</span></h2>
+    <div class="sub">Cuánto cobras por hora, contando <b>todo el tiempo</b> que trabajas.</div>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">1º</div><div class="w">primer<br>paso</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="fl" style="justify-content:center;gap:0"><div class="fr"><div class="a">Lo que cobras<br>por el trabajo</div><div class="l"></div><div class="b">Todas las horas,<br>también las que<br>no cobras</div></div><div class="x30">=</div><div class="lv ok"><b>Tu hora real</b>Lo que cobras de verdad por cada hora.</div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 06 · La cuenta del margen ============ -->
+<div class="frame d" data-name="06_margen">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>Y tu margen,<br><span class="gold">con 3 meses.</span></h2>
+  </div>
+  <div class="cl"><div class="in"><div class="n">30</div><div class="w">% · la línea<br>roja</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="fl" style="justify-content:center;gap:0"><div class="fr"><div class="a">Lo facturado<br>− lo que cuesta</div><div class="b" style="margin-top:12px;font-size:26px;color:rgba(255,255,255,.8)">(con tu sueldo dentro)</div><div class="l"></div><div class="b">Lo facturado</div></div><div class="x30">× 100</div><div class="lv"><b>Menos del 30 %</b>Tu carta de servicios no está sosteniendo el negocio.</div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 07 · Cierre Instagram ============ -->
+<div class="frame d" data-name="07_cierre-ig">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>¿Cuánto cobras por hora<br><span class="gold">en tu taller, de verdad?</span></h2>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">10</div><div class="w">minutos<br>y es gratis</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="fl" style="justify-content:center;gap:28px"><div class="esc">Escáner de Salud<br>Empresarial</div><div class="go">masesora.es</div><div class="pill2">Gratis · 10 minutos</div><div class="pill2">Enlace en el perfil</div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 07 · Cierre TikTok ============ -->
+<div class="frame d" data-name="07_cierre-tt">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Margen · Taller</span></div>
+    <h2>¿Cuánto cobras por hora<br><span class="gold">en tu taller, de verdad?</span></h2>
+  </div>
+  <div class="cl"><div class="in"><div class="n sm">10</div><div class="w">minutos<br>y es gratis</div></div><div class="who"><b>MAITE</b><span>La Clínica de Empresas</span></div></div>
+  <div class="fl" style="justify-content:center;gap:28px"><div class="esc">Escáner de Salud<br>Empresarial</div><div class="go">masesora.es</div><div class="pill2">Gratis · 10 minutos</div><div class="pill2">Enlace en mi perfil</div></div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
