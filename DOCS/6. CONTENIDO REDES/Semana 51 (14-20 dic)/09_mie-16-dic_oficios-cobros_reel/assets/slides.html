@@ -1,0 +1,157 @@
+<!-- Pieza 09 · Oficios × Cobros · reel 9:16 (1080x1920), montado con render.py + reel.json.
+     Sin voz de Maite: vídeo con música. Cuando deje assets/voz.m4a, se limpia con voz.py y se vuelve a montar.
+     Zona segura de Instagram/TikTok: y 250 a 1500 y margen derecho de 120 px (botones de TikTok).
+     Sin cifras de dinero: el plan no trae ejemplo en euros para esta pieza. Solo plazos (30, 60, 90 días) y el umbral del 20 % (§5). -->
+<style>
+.frame{height:1920px}
+.safe{top:250px;bottom:420px;right:150px;justify-content:center}
+.r .tag{position:absolute;top:0;left:0;margin:0}
+.brand{bottom:300px}
+.r h1{font-size:96px;line-height:1.08;margin-top:40px}
+.r h2{font-size:68px;line-height:1.12;margin-top:20px}
+.r .sub{font-size:38px;line-height:1.32;color:rgba(255,255,255,.85);margin-top:28px;font-weight:500}
+.r .sub b{color:var(--gold2);font-weight:700}
+/* Gancho: línea de tiempo hoy → día 60 */
+.tl{margin-top:70px;position:relative;height:190px}
+.tl .ln{position:absolute;left:30px;right:30px;top:40px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--gold),rgba(184,157,82,.3) 50%,var(--ok))}
+.tl .pt{position:absolute;top:0;width:200px;text-align:center}
+.tl .pt .d{width:88px;height:88px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px;background:var(--navy2);border:4px solid var(--gold)}
+.tl .pt .l{margin-top:14px;font-weight:700;font-size:30px;line-height:1.2}
+.tl .pt .l span{display:block;font-weight:500;font-size:24px;color:rgba(255,255,255,.7)}
+.tl .ln{left:100px;right:100px}
+.tl .a{left:0}.tl .b{left:50%;margin-left:-100px}.tl .c{right:0}
+.tl .a .d{background:var(--gold);color:var(--navy)}
+.tl .c .d{background:var(--ok);border-color:var(--ok)}
+.tl .b .d{border-style:dashed}
+/* Quién cobra cuándo */
+.who{margin-top:44px;display:flex;flex-direction:column;gap:18px}
+.who .w{display:flex;align-items:center;justify-content:space-between;gap:20px;border-radius:24px;padding:26px 30px;background:rgba(255,255,255,.06);border-left:12px solid var(--crit)}
+.who .w .k{font-weight:700;font-size:38px;line-height:1.15}
+.who .w .k span{display:block;font-weight:500;font-size:26px;color:rgba(255,255,255,.7);margin-top:4px}
+.who .w .v{font-weight:800;font-size:40px;color:var(--gold2);white-space:nowrap;text-align:right}
+.who .w.you{border-left-color:var(--ok);background:rgba(46,125,79,.18)}
+.who .w.you .v{color:#fff}
+.lv{margin-top:36px;border-radius:24px;padding:28px 30px;font-size:34px;font-weight:600;line-height:1.3;background:var(--crit)}
+.lv b{display:block;font-size:38px;font-weight:800}
+.r .quote{margin-top:60px;font-size:62px;line-height:1.22;font-weight:700;border-left:10px solid var(--gold);padding-left:36px}
+.r .quote em{font-style:normal;color:var(--gold2)}
+.r .step{margin-bottom:18px}
+.r .step .t{font-size:38px}
+.r .step .t span{font-size:28px}
+.r .frac{margin-top:40px;padding:36px 30px}
+.r .frac .top{font-size:44px}
+.r .frac .bot{font-size:40px}
+.x100{font-weight:800;font-size:64px;text-align:center;margin:18px 0 0}
+.esc{font-weight:700;font-size:32px;letter-spacing:.16em;color:var(--gold2);text-transform:uppercase;line-height:1.35;margin-top:70px}
+.r .go{margin-top:24px;font-size:64px;padding:34px}
+.pill2{margin-top:22px;text-align:center;border:3px solid var(--gold);color:var(--gold2);font-weight:700;font-size:34px;letter-spacing:.08em;padding:22px 10px;border-radius:999px}
+</style>
+
+<!-- ============ 01 · Gancho A ============ -->
+<div class="frame r" data-name="01_gancho">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h1>Terminas la instalación hoy.<br><span class="gold">Cobras dentro de 60 días.</span></h1>
+    <div class="tl">
+      <div class="ln"></div>
+      <div class="pt a"><div class="d">HOY</div><div class="l">Terminas<span>y pagas material</span></div></div>
+      <div class="pt b"><div class="d">30</div><div class="l">Nóminas<span>pagadas</span></div></div>
+      <div class="pt c"><div class="d">60</div><div class="l">Cobras<span>por fin</span></div></div>
+    </div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 01 · Gancho B (TikTok, a los 14 días) · banco de ganchos §9, nº 1 ============ -->
+<div class="frame r" data-name="01_gancho_B">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h1>Lo has trabajado, lo has facturado y no lo has cobrado.<br><span class="gold">Eso se arregla, y se mide.</span></h1>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 01 · Gancho C (TikTok, a los 21 días) ============ -->
+<div class="frame r" data-name="01_gancho_C">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h1>Pagas hoy.<br>Cobras en 60 días.<br><span class="gold">¿Quién financia a quién?</span></h1>
+    <div class="sub">Electricistas, fontaneros, instaladores: <b>mira tus cobros</b>.</div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 02 · El desfase ============ -->
+<div class="frame r" data-name="02_desfase">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h2>Quién cobra<br><span class="gold">y cuándo:</span></h2>
+    <div class="who">
+      <div class="w"><div class="k">El material<span>tu proveedor</span></div><div class="v">Ya</div></div>
+      <div class="w"><div class="k">Tu equipo<span>las nóminas</span></div><div class="v">Fin de mes</div></div>
+      <div class="w you"><div class="k">Tú<span>tu cliente te paga</span></div><div class="v">30, 60<br>o 90 días</div></div>
+    </div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 03 · Lo estás financiando ============ -->
+<div class="frame r" data-name="03_financias">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <div class="quote">Ese dinero es beneficio tuyo<br><em>que estás financiando gratis a tus clientes.</em></div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 04 · La cuenta ============ -->
+<div class="frame r" data-name="04_cuenta">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h2>Haz tu cuenta,<br><span class="gold">con 3 meses:</span></h2>
+    <div class="frac"><div class="top">Facturas vencidas<br>sin cobrar</div><div class="bar"></div><div class="bot">Lo facturado en 3 meses</div></div>
+    <div class="x100">× 100</div>
+    <div class="lv"><b>Más del 20 %</b>Es una fuga real de caja.</div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 05 · El tratamiento ============ -->
+<div class="frame r" data-name="05_tratamiento">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h2>Lo que la frena:</h2>
+    <div style="margin-top:36px">
+      <div class="step"><div class="n">1</div><div class="t">Facturar al entregar<span>el mismo día que terminas</span></div></div>
+      <div class="step"><div class="n">2</div><div class="t">Reclamar lo vencido<span>con una carta formal, no a mano</span></div></div>
+      <div class="step"><div class="n">3</div><div class="t">Corregir el desfase<span>entre cuando cobras y cuando pagas</span></div></div>
+    </div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 06 · Cierre Instagram ============ -->
+<div class="frame r" data-name="06_cierre-ig">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h2>¿Cuánto tienes<br><span class="gold">en la calle?</span></h2>
+    <div class="esc">Escáner de Salud Empresarial</div>
+    <div class="go">masesora.es</div>
+    <div class="pill2">Gratis · 10 minutos</div>
+    <div class="pill2">Enlace en el perfil</div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
+
+<!-- ============ 06 · Cierre TikTok ============ -->
+<div class="frame r" data-name="06_cierre-tt">
+  <div class="safe">
+    <div class="tag"><span class="pill">UCI</span><span class="txt">Cobros · Oficios</span></div>
+    <h2>¿Cuánto tienes<br><span class="gold">en la calle?</span></h2>
+    <div class="esc">Escáner de Salud Empresarial</div>
+    <div class="go">masesora.es</div>
+    <div class="pill2">Gratis · 10 minutos</div>
+    <div class="pill2">Enlace en mi perfil</div>
+  </div>
+  <div class="brand"><div class="wm">MASESORA<small>DINAMISMO EMPRESARIAL</small></div><div class="hd">@laclinicadempresas</div></div>
+</div>
