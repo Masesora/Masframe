@@ -64,6 +64,7 @@ En La Clínica de Empresas te hacemos ver el verdadero valor de tu negocio. Empi
 -
 
 ## Estado del agente
+- 7 dic · Gancho C (`reel_tiktok_C.mp4`, mismo pie de TikTok) programado en TikTok para el jue 10 dic, 19:00 (Madrid); comprobado en TikTok Studio → Contenido. Con esto quedan programados los ganchos A, B y C de la pieza.
 - 4 dic · Gancho C (`reel_tiktok_C.mp4`, TikTok, jue 10 dic, 19:00) sigue **sin programar**: la extensión de Chrome de Maite no está conectada. Los archivos ya están en `Documentos\Claude\redes_para_subir\01_mie-18-nov_taller-caja_reel\`. Se reintenta en la próxima pasada (margen hasta el 10 dic).
 - 3 dic · Gancho C (`reel_tiktok_C.mp4`, TikTok, jue 10 dic, 19:00) **sin programar**: Chrome de Maite no respondía (extensión desconectada). Vídeo y `compartir.md` copiados a `Documentos\Claude\redes_para_subir\01_mie-18-nov_taller-caja_reel\`. Se reintenta en la próxima pasada (hay margen hasta el 10 dic).
 - 25 nov · Gancho B (`reel_tiktok_B.mp4`, mismo pie de TikTok) programado en TikTok para el jue 3 dic, 19:00 (Madrid); comprobado en TikTok Studio → Contenido. El C (jue 10 dic, 19:00) entra en la ventana de 10 días a partir del 30 nov.
