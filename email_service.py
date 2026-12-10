@@ -10,7 +10,7 @@ FROM_EMAIL     = "info@masesora.com"
 # Buzon interno que recibe copia de cada informe ESE (aviso de lead nuevo).
 # Vacio = sin copia.
 ESE_COPIA_EMAIL = os.environ.get("ESE_COPIA_EMAIL", "info@masesora.com")
-CLINICA_URL    = "https://laclinicadempresas.masesora.com"
+CLINICA_URL    = "https://masfront.onrender.com"
 INSTAGRAM      = "@laclinicadempresas"
 WEB            = "www.masesora.com"
 TELEFONO       = "609 987 436"
